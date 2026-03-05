@@ -185,6 +185,8 @@
   },
   "active": "e3fb4985d062e7a8",
   "lastOpenFiles": [
+    "README.md",
+    "New Text Document.txt",
     "02 - Laravel Core/01 - Laravel Architecture.md",
     "02 - Laravel Core/02 - Request Lifecycle.md",
     "02 - Laravel Core/03 - Middleware Pipeline.md",
@@ -209,7 +211,6 @@
     "06 - Database & Eloquent/03 - Relationships.md",
     "06 - Database & Eloquent/02 - Eloquent ORM.md",
     "06 - Database & Eloquent/01 - Migrations and Schema.md",
-    "05 - Authorization/02 - Policies and Gates.md",
-    "05 - Authorization/01 - Authorization Overview.md"
+    "05 - Authorization/02 - Policies and Gates.md"
   ]
 }
